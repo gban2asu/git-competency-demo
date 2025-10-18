@@ -1,1 +1,2 @@
-print ("Hello from different branch!!!)
+
+print ("merged message")
